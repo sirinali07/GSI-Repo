@@ -5,8 +5,10 @@ on: push
 jobs:
   first_job:
     runs-on: ubuntu-latest
-    
+
     steps:
+    - name: Checkout repo
+      uses: actions/checkout@v6
     - name: Wellcome message
       run: echo "Wellcome to GSI GH-200 Training"
     - name: List the files
