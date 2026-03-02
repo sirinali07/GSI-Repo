@@ -1,0 +1,15 @@
+name: My First GitHub Action Workflow
+
+on: push
+
+jobs:
+  first_job:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Wellcome message
+      run: echo "Wellcome to GSI GH-200 Training"
+    - name: List the files
+      run: ls 
+    - name: Read the file content
+      run: cat README.md
